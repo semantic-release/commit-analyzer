@@ -19,10 +19,10 @@
     "Matt Travi <npm@travi.org> (https://matt.travi.org/)"
   ],
   "dependencies": {
-    "conventional-changelog-angular": "^8.0.0",
-    "conventional-changelog-writer": "^8.0.0",
-    "conventional-commits-filter": "^5.0.0",
-    "conventional-commits-parser": "^6.0.0",
+    "conventional-changelog-angular": "^9.0.0",
+    "conventional-changelog-conventionalcommits": "^10.0.0",
+    "conventional-commits-filter": "^6.0.0",
+    "conventional-commits-parser": "^7.0.0",
     "debug": "^4.0.0",
     "import-from-esm": "^2.0.0",
     "lodash-es": "^4.17.21",
@@ -31,12 +31,6 @@
   "devDependencies": {
     "ava": "6.4.1",
     "c8": "11.0.0",
-    "conventional-changelog-atom": "5.1.0",
-    "conventional-changelog-conventionalcommits": "10.4.1",
-    "conventional-changelog-ember": "5.1.0",
-    "conventional-changelog-eslint": "6.1.0",
-    "conventional-changelog-express": "5.1.0",
-    "conventional-changelog-jshint": "5.2.0",
     "lockfile-lint": "5.1.0",
     "ls-engines": "0.9.4",
     "npm-run-all2": "9.0.4",
@@ -46,7 +40,7 @@
     "sinon": "22.1.0"
   },
   "engines": {
-    "node": ">=20.8.1"
+    "node": ">=26.13"
   },
   "files": [
     "lib",
@@ -87,7 +81,7 @@
     ]
   },
   "peerDependencies": {
-    "semantic-release": ">=20.1.0"
+    "@semantic-release/core": ">=1.0.0"
   },
   "prettier": {
     "printWidth": 120,
