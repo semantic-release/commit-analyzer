@@ -29,7 +29,7 @@
     "micromatch": "^4.0.2"
   },
   "devDependencies": {
-    "ava": "8.6.0",
+    "ava": "8.6.1",
     "c8": "12.0.0",
     "lockfile-lint": "5.1.1",
     "ls-engines": "0.10.1",
